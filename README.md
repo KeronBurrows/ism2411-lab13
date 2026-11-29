@@ -5,5 +5,5 @@
 **Run command:**
 
 ```bash
-python explore.py
+python ism2411-lab13/explore.py
 ```
